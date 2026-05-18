@@ -1,0 +1,218 @@
+ @charset "UTF-8";      
+
+
+  
+
+@font-face {
+    font-family: 'idroid'; /* Use um nome simples, sem a extensão .otf */
+    src: url('idroid.otf') format('opentype'); 
+    font-weight: normal;
+    font-style: normal;
+}
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+    
+
+ * {
+   margin: 0px;
+   padding: 0px;  
+ }
+
+
+  body {
+   font-family: "Open Sans", sans-serif;      
+            background-color: blanchedalmond;
+            margin: 0px;
+            padding: 0px;
+           
+          
+                   
+        }
+
+        .paragrafosprincipais {
+         margin-bottom: 45px;
+          text-indent: 25px;
+         font-family: roboto, sans-serif, Arial, Helvetica, sans-serif;  
+         letter-spacing: 3px;        
+         line-height: 1.8em;          
+
+         
+       
+       
+  
+        }
+
+        .imagens {
+        display: block;
+           margin: auto;           
+         width: 1250px;
+         margin-bottom: 40px;      
+        }
+
+        
+
+        header {
+    background-image: linear-gradient(#317531, #033303, #92CA92);
+    padding: 30px 10px;
+    height: 150px;           
+    color: white; /* Deixa as letras brancas */
+}
+
+   
+   #cabecalho1 {
+      font-size: 40px;
+text-align: center;
+margin-bottom: 40px;      
+
+   }
+
+   #cabecalho2 {         
+      font-size: 20px;                  
+      text-align: center;
+      margin-bottom: 40px;        
+   }
+            
+   main {
+      background-color: White;
+      width: 95%; 
+      max-width: 1300px;                     
+      margin: auto;   
+      padding: 20px;  
+      border-bottom-left-radius: 10px;     
+      border-top-right-radius: 10px;  
+      box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.2);
+     text-align: justify;
+     letter-spacing: 3px;
+     margin-bottom: 40px;
+    
+    
+      
+   }
+
+   .historia-mascote {
+     
+      font-family: idroid;
+      margin-bottom: 25px;   
+       color: #086308;   
+       letter-spacing: 5px;
+                                          
+   }
+
+   .primeira-versão {  
+      background-image: linear-gradient(to right,#92CA92, #DFF5DF);   
+      font-family: idroid;    
+      margin-bottom: 25px;   
+      color: #033303; 
+      letter-spacing: 5px;
+
+   }
+        
+   nav {
+      display: block;
+      color: White;   
+      font-family:  "Open Sans", sans-serif;  
+      text-decoration: none;    
+   }
+
+   nav a {
+      color: White;  
+       text-decoration: none;   
+       font-size: 20px;          
+   }
+   .p1 {
+      display: inline;
+      margin-left: 10px; 
+      color: White;
+      font-family:  "Open Sans", sans-serif;
+      text-align: justify;   
+      
+
+   }
+
+   .p1:hover {
+background-color: #92CA92;
+box-shadow: 1px 1px 1px #B2BEBF; 
+border-radius: 5px; 
+padding: 8px 8px 8px 8px;                              
+                 }  
+         
+  mark {
+   background-color: #3e7e3e42;                
+  color: #086308cf;
+  
+  }
+
+  .link-textual {
+  background-color: #185f182c;
+  color: #073107;
+
+  }
+
+  span {
+   color:#0c950c;
+  }
+
+  img {
+   display: block;
+   margin: auto;        
+   width: 450px;    
+   margin-bottom: 40px;                        
+  }
+
+  .video-container {
+    background-color: #3d8652; /* Cor verde do Android */
+    margin: 20px auto; /* Centraliza e dá espaço em cima/baixo */
+    padding: 15px; /* Espaço entre a borda e o vídeo */
+    width: 90%;
+    max-width: 100%; /* Largura máxima igual à do vídeo */                      
+    /* Arredondar as bordas (como você aprendeu antes!) */
+    border-radius: 10px;
+    display: flex;    
+    justify-content: center;  
+    margin-bottom: 60px;              
+        
+   }
+
+   .video-container iframe {
+    width: 100%; 
+    height: 500px;                                     
+    /* 2. Use aspect-ratio para manter o formato de cinema sem achatar */
+    aspect-ratio: 4 / 3; 
+    border: none;
+    margin-bottom: 40px;            
+}
+
+ul {
+   margin-bottom: 40px;
+
+}
+
+aside {
+   background-color: #67b46773;
+   width: 95%;     
+   padding: 20px;             
+   border-radius: 15px;    
+   margin: auto;           
+   margin-bottom: 40px;                                         
+}
+
+aside > h1 {                                               
+   background-color: #133913c4;
+   color: White; 
+   border-radius: 15px 15px 0px 0px;                                            
+ text-indent: 12px;       
+ margin: -20px -20px 20px -20px;                               
+ padding: 10px;                                          
+}
+
+aside > ul {
+    list-style-position: inside; /* Faz as bolinhas/números entrarem na caixa */
+    columns: 2;                  /* DICA extra: divide a lista em duas colunas como no desafio original */
+}
+
+#direito-autoral {
+   background-color: #103e10da;
+   color: White;     
+   text-align: center;                     
+}
+  
